@@ -8,7 +8,7 @@ It is a shared engine for games in the Powered by the Apocalypse style. It handl
 
 In Foundry, open Game Systems, choose Install System, and paste this into Manifest URL:
 
-https://github.com/arronwilder-ui/pbta-engine/releases/latest/download/system.json
+https://github.com/PbtArron/pbta-engine/releases/latest/download/system.json
 
 ## Status
 
