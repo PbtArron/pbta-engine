@@ -12,4 +12,4 @@ https://github.com/PbtArron/pbta-engine/releases/latest/download/system.json
 
 ## Status
 
-Version 0.1.0, an early version. On its own it does nothing playable.
+Version 0.2.1, an early version. On its own it does nothing playable.
